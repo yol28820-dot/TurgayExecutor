@@ -1,0 +1,7 @@
+com.turgay.executor.app-pngs-0 /data/data/com.termux/files/home/TurgayExecutor/app/build/generated/res/pngs/debug
+com.turgay.executor.app-resValues-1 /data/data/com.termux/files/home/TurgayExecutor/app/build/generated/res/resValues/debug
+com.turgay.executor.app-packageDebugResources-2 /data/data/com.termux/files/home/TurgayExecutor/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+com.turgay.executor.app-packageDebugResources-3 /data/data/com.termux/files/home/TurgayExecutor/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+com.turgay.executor.app-debug-4 /data/data/com.termux/files/home/TurgayExecutor/app/build/intermediates/merged_res/debug/mergeDebugResources
+com.turgay.executor.app-debug-5 /data/data/com.termux/files/home/TurgayExecutor/app/src/debug/res
+com.turgay.executor.app-main-6 /data/data/com.termux/files/home/TurgayExecutor/app/src/main/res

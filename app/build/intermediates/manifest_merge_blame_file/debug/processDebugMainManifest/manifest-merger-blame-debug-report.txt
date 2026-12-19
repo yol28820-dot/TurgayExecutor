@@ -1,0 +1,49 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.turgay.executor"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="28" />
+10
+11    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+11-->/data/data/com.termux/files/home/TurgayExecutor/app/src/main/AndroidManifest.xml:2:5-77
+11-->/data/data/com.termux/files/home/TurgayExecutor/app/src/main/AndroidManifest.xml:2:22-75
+12
+13    <application
+13-->/data/data/com.termux/files/home/TurgayExecutor/app/src/main/AndroidManifest.xml:3:5-17:19
+14        android:debuggable="true"
+15        android:extractNativeLibs="false"
+16        android:label="Turgay Executor"
+16-->/data/data/com.termux/files/home/TurgayExecutor/app/src/main/AndroidManifest.xml:5:9-40
+17        android:theme="@android:style/Theme.Material.NoActionBar" >
+17-->/data/data/com.termux/files/home/TurgayExecutor/app/src/main/AndroidManifest.xml:4:9-66
+18        <activity
+18-->/data/data/com.termux/files/home/TurgayExecutor/app/src/main/AndroidManifest.xml:6:9-13:20
+19            android:name="com.turgay.executor.MainActivity"
+19-->/data/data/com.termux/files/home/TurgayExecutor/app/src/main/AndroidManifest.xml:7:13-41
+20            android:exported="true" >
+20-->/data/data/com.termux/files/home/TurgayExecutor/app/src/main/AndroidManifest.xml:8:13-36
+21            <intent-filter>
+21-->/data/data/com.termux/files/home/TurgayExecutor/app/src/main/AndroidManifest.xml:9:13-12:29
+22                <action android:name="android.intent.action.MAIN" />
+22-->/data/data/com.termux/files/home/TurgayExecutor/app/src/main/AndroidManifest.xml:10:17-68
+22-->/data/data/com.termux/files/home/TurgayExecutor/app/src/main/AndroidManifest.xml:10:25-66
+23
+24                <category android:name="android.intent.category.LAUNCHER" />
+24-->/data/data/com.termux/files/home/TurgayExecutor/app/src/main/AndroidManifest.xml:11:17-76
+24-->/data/data/com.termux/files/home/TurgayExecutor/app/src/main/AndroidManifest.xml:11:27-74
+25            </intent-filter>
+26        </activity>
+27
+28        <service
+28-->/data/data/com.termux/files/home/TurgayExecutor/app/src/main/AndroidManifest.xml:14:9-16:39
+29            android:name="com.turgay.executor.OverlayService"
+29-->/data/data/com.termux/files/home/TurgayExecutor/app/src/main/AndroidManifest.xml:15:13-43
+30            android:exported="false" />
+30-->/data/data/com.termux/files/home/TurgayExecutor/app/src/main/AndroidManifest.xml:16:13-37
+31    </application>
+32
+33</manifest>
